@@ -17,7 +17,6 @@ class Program
             Console.Clear();
             Console.WriteLine("Əmrlər üçün yuxarı/aşağı oxları istifadə edin, Enter basın:\n");
 
-            // Menu göstər
             for (int i = 0; i < menuItems.Length; i++)
             {
                 if (i == selectedIndex) { 
